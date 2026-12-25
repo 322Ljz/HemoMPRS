@@ -1,6 +1,6 @@
-# HemoMIRS
+# HemoMPRS
 
-HemoMIRS is a framework for hemolytic peptide classification using frozen multilayer ESM2 representations, channel/residue refinement, SS3-assisted local encoding and peptide-level evidence pooling. The HC50 regression network is trained independently with a scalar output.
+HemoMPRS is a framework for hemolytic peptide classification using frozen multilayer ESM2 representations, channel/residue refinement, SS3-assisted local encoding and peptide-level evidence pooling. The HC50 regression network is trained independently with a scalar output.
 
 ## Repository structure
 ```
